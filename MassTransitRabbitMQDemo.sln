@@ -1,0 +1,42 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{31A2BE76-999E-45AF-9B88-BF48B98EECC3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MassTransitRabbitMQDemo.Shared", "src\MassTransitRabbitMQDemo.Shared\MassTransitRabbitMQDemo.Shared.csproj", "{F93D0CFE-62E5-439D-B549-FE27B1BC7C92}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MassTransitRabbitMQDemo.BasicOrderAPI", "src\MassTransitRabbitMQDemo.BasicOrderAPI\MassTransitRabbitMQDemo.BasicOrderAPI.csproj", "{74D6D2F6-5387-4E12-906F-3478724A1A91}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MassTransitRabbitMQDemo.BasicStockAPI", "src\MassTransitRabbitMQDemo.BasicStockAPI\MassTransitRabbitMQDemo.BasicStockAPI.csproj", "{F6E3319E-E89B-49D8-A0A9-1617C0B87A26}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MassTransitRabbitMQDemo.BasicPaymentAPI", "src\MassTransitRabbitMQDemo.BasicPaymentAPI\MassTransitRabbitMQDemo.BasicPaymentAPI.csproj", "{032A6A69-B60D-4A23-B27D-575EC8BE76ED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F93D0CFE-62E5-439D-B549-FE27B1BC7C92} = {31A2BE76-999E-45AF-9B88-BF48B98EECC3}
+		{74D6D2F6-5387-4E12-906F-3478724A1A91} = {31A2BE76-999E-45AF-9B88-BF48B98EECC3}
+		{F6E3319E-E89B-49D8-A0A9-1617C0B87A26} = {31A2BE76-999E-45AF-9B88-BF48B98EECC3}
+		{032A6A69-B60D-4A23-B27D-575EC8BE76ED} = {31A2BE76-999E-45AF-9B88-BF48B98EECC3}
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F93D0CFE-62E5-439D-B549-FE27B1BC7C92}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F93D0CFE-62E5-439D-B549-FE27B1BC7C92}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F93D0CFE-62E5-439D-B549-FE27B1BC7C92}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F93D0CFE-62E5-439D-B549-FE27B1BC7C92}.Release|Any CPU.Build.0 = Release|Any CPU
+		{74D6D2F6-5387-4E12-906F-3478724A1A91}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{74D6D2F6-5387-4E12-906F-3478724A1A91}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{74D6D2F6-5387-4E12-906F-3478724A1A91}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{74D6D2F6-5387-4E12-906F-3478724A1A91}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F6E3319E-E89B-49D8-A0A9-1617C0B87A26}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F6E3319E-E89B-49D8-A0A9-1617C0B87A26}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F6E3319E-E89B-49D8-A0A9-1617C0B87A26}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F6E3319E-E89B-49D8-A0A9-1617C0B87A26}.Release|Any CPU.Build.0 = Release|Any CPU
+		{032A6A69-B60D-4A23-B27D-575EC8BE76ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{032A6A69-B60D-4A23-B27D-575EC8BE76ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{032A6A69-B60D-4A23-B27D-575EC8BE76ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{032A6A69-B60D-4A23-B27D-575EC8BE76ED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

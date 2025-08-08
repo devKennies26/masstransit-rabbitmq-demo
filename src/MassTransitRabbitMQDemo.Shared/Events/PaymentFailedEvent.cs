@@ -1,0 +1,7 @@
+namespace MassTransitRabbitMQDemo.Shared.Events;
+
+public class PaymentFailedEvent
+{
+    public string OrderId { get; set; }
+    public string Info { get; set; }
+}
